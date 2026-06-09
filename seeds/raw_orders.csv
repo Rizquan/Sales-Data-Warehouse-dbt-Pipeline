@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,status
+1001,C001,P001,2024-01-05,2,299.99,completed
+1002,C002,P003,2024-01-07,1,49.99,completed
+1003,C001,P002,2024-01-12,3,89.99,completed
+1004,C003,P001,2024-02-01,1,299.99,returned
+1005,C004,P004,2024-02-14,2,19.99,completed
+1006,C002,P002,2024-02-20,1,89.99,completed
+1007,C005,P003,2024-03-03,4,49.99,completed
+1008,C003,P005,2024-03-15,2,149.99,completed
+1009,C001,P004,2024-03-22,1,19.99,completed
+1010,C005,P001,2024-04-01,1,299.99,completed

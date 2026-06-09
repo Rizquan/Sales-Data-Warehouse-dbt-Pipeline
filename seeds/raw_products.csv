@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_cost,unit_price
+P001,Laptop Pro 15,Electronics,200.00,299.99
+P002,Wireless Mouse,Accessories,30.00,89.99
+P003,USB-C Hub,Accessories,15.00,49.99
+P004,Screen Cleaner,Accessories,5.00,19.99
+P005,Mechanical Keyboard,Electronics,80.00,149.99

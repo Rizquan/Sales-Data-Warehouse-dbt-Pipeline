@@ -1,0 +1,26 @@
+name: "sales_dwh"
+version: "1.0.0"
+config-version: 2
+
+profile: "sales_dwh"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+seeds:
+  sales_dwh:
+    +schema: raw # seeds load into the raw schema
+
+models:
+  sales_dwh:
+    staging:
+      +schema: staging
+      +materialized: view # staging = views (lightweight)
+    marts:
+      +schema: marts
+      +materialized: table # marts = tables (fast for queries)

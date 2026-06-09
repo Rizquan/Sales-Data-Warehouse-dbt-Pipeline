@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,country,signup_date
+C001,James,Silva,james@email.com,UK,2023-06-01
+C002,Priya,Nair,priya@email.com,India,2023-07-15
+C003,Omar,Hassan,omar@email.com,UAE,2023-08-20
+C004,Sarah,Chen,sarah@email.com,Singapore,2023-09-10
+C005,Amir,Khan,amir@email.com,Pakistan,2023-11-30
